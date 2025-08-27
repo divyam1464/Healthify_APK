@@ -27,4 +27,4 @@ To get started with Healthify, follow these steps:
 4. Run the application on your preferred Android device or emulator.
 
 ## Contact:
-For any inquiries or support, please contact us at: [divyansh.malani@gmail.com](mailto:divyansh.malani@gmail.com)
+For any inquiries or support, please contact us at: [divyam7246@gmail.com](mailto:divyam7246@gmail.com)
